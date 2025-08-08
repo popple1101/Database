@@ -1,0 +1,13 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Class250616\\lib\\lombok.jar",
+        "c:\\Class250616\\lib\\ojdbc8.jar",
+        "c:\\Class250616\\lib\\ojdbc11-23.9.0.25.07.jar",
+        "c:\\Class250616\\lib\\HikariCP-6.2.1.jar",
+        "c:\\Class250616\\lib\\slf4j-api-2.0.16.jar",
+        "c:\\Class250616\\lib\\slf4j-simple-2.0.16.jar"
+    ]
+}
